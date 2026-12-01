@@ -1,9 +1,23 @@
+
 const prompt = require("prompt-sync")()
 
-const metaVendas = Number(prompt("Digite a quantidade de vendas: "))
+const quantidade = Number(prompt("Quantas vendas? "))
 
-for (let i = 0; i < metaVendasendas; i++) {
-    const vendas = prompt("Digite a venda diária: ")
-    const element = array[i]
-    
+const vendasDaSemana = []
+
+for (let i = 1; i <= quantidade; i++) {
+  const venda = Number(prompt(`Venda ${i}: `))
+  vendasDaSemana.push(venda)
 }
+
+let menorVenda = vendasDaSemana[0]
+
+for (let i = 0; i < vendasDaSemana.length; i++) {
+  if (vendasDaSemana[i] < menorVenda) {
+    menorVenda = vendasDaSemana[i]
+  }
+}
+
+console.log(menorVenda)
+
+module.exports = menorVenda
