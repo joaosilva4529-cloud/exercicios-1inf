@@ -1,7 +1,15 @@
+
 const prompt = require("prompt-sync")()
-let totalProduzido = 0
+
 const dias = Number(prompt("Quantos dias? "))
-for (let i = 1; i <= dias; i++) {
-    const totalProduzido = Number(prompt("Digite a produção diária: "))
+
+let totalProduzido = 0
+
+for (let dia = 1; dia <= dias; dia++) {
+  const producao = Number(prompt(`Produção do dia ${dia}: `))
+  totalProduzido = totalProduzido + producao
 }
+
+console.log(totalProduzido)
+
 module.exports = totalProduzido
