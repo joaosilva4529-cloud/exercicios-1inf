@@ -7,8 +7,8 @@ Link das Salas: <a href="https://meet.google.com/cbk-trzb-svk" target="_blank">S
 
 | Disciplina | Prova 1 | Prova 2 |
 | --- | --- | --- |
-| Planejamento de Carreira | [Link 1](https://forms.gle/snk5S2c5KECQhhyJ7) | Link 2 |
-| Arq. e Manutenção de Computadores | [Link 1](https://docs.google.com/forms/d/e/1FAIpQLSdeahJxKUjQ3hGT6VA_itn-91MCu3wo1z1FDS9Ekn7sVlmd0A) | [Link 2](https://docs.google.com/forms/d/e/1FAIpQLSeBANo8tqY-j5RgoxYE90vQhG6hmAmQCCedbVTks2zvP7rUHA/viewform) |
+| Planejamento de Carreira | [Link 1](https://forms.gle/snk5S2c5KECQhhyJ7) | [Link 2](https://forms.gle/U7fDi4C3GznWbboh7) |
+| Arq. e Manutenção de Computadores | [Link 1](https://docs.google.com/forms/d/e/1FAIpQLSdeahJxKUjQ3hGT6VA_itn-91MCu3wo1z1FDS9Ekn7sVlmd0A/viewform) | [Link 2](https://docs.google.com/forms/d/e/1FAIpQLSeBANo8tqY-j5RgoxYE90vQhG6hmAmQCCedbVTks2zvP7rUHA/viewform) |
 | Lógica de Programação | Link 1 | Link 2 |
 | HTML & CSS | Link 1 | Link 2 |
 
