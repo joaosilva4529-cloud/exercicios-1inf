@@ -1,12 +1,18 @@
+
 const prompt = require("prompt-sync")()
 
-let turnos = Number(prompt("Digite a quantidade de turnos: "))
-let turnosAcimaDaMeta = 0 
+const turnos = Number(prompt("Quantos turnos? "))
 
-for (let i = 0; i < turnos; i++) {
-    let peças = Number(prompt("Digite a quantidade de peças: "))
-    if (peças < 15) {
-        turnosAcimaDaMeta++
-    }
-} 
+let turnosAcimaDaMeta = 0
+
+for (let turno = 1; turno <= turnos; turno++) {
+  const pecas = Number(prompt(`Peças do turno ${turno}: `))
+
+  if (pecas > 15) {
+    turnosAcimaDaMeta = turnosAcimaDaMeta + 1
+  }
+}
+
+console.log(turnosAcimaDaMeta)
+
 module.exports = turnosAcimaDaMeta
